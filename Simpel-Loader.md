@@ -6,32 +6,42 @@ Simple loader has two main purposes. First, the plugin provides a simple and lig
 Secondly, the plugin serves as a proof of concept/tutorial for a jQuery plugin. The plugin also comes with Unit Test (QUnit) that also serves as a proof of concept/tutorial to writing JavaScript Unit Test with [QUnit](https://qunitjs.com/).
 
 ## Icon Image Option
-Default 
+default 
 
-Gears
+gears
 
-HourGlass 
+hourglass 
 
-Ripple
+ripple
 
 ## Icon Size Options
-Small 
+small 
 24x24px
 
-Medium 
+medium 
 74x74px
 
-Large
+large
 124x124px
 
 ## Usage 
 To Use the plugin: 
-1. Include the file jquery-simpleLoader.js in your html file. 
-2. call showLoader() with the icon and size options 
+Include the file jquery-simpleLoader.js in your html file. 
+
+Call showLoader() with the icon and size options 
+```
      $(".display-loader").click(function(){
          $(".some-content").showLoader({
              icon: "gears",// default, gears, hourglass, ripple
              size: "medium"// small, medium, large
          });
      });
+```
+
+Call hideLoader() to hide the loader 
+```
+$(".hide-loader").click(function(){
+    $(".some-content").hideLoader();
+});
+```
  
