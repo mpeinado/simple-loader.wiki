@@ -30,12 +30,12 @@ Include the file jquery-simpleLoader.js in your html file.
 
 Call showLoader() with the icon and size options 
 ```
-     $(".display-loader").click(function(){
-         $(".some-content").showLoader({
-             icon: "gears",// default, gears, hourglass, ripple
-             size: "medium"// small, medium, large
-         });
-     });
+$(".display-loader").click(function(){
+    $(".some-content").showLoader({
+        icon: "gears",// default, gears, hourglass, ripple
+        size: "medium"// small, medium, large
+    });
+});
 ```
 
 Call hideLoader() to hide the loader 
